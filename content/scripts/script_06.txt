@@ -1,0 +1,7 @@
+The most underrated skill in AI right now.
+Context engineering.
+Not prompting. Not fine-tuning.
+Building the layer that makes every prompt smarter.
+Before you even type it.
+When your AI knows you, it stops sounding like AI.
+r/ContextBuilders — come build with us.
